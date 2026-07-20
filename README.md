@@ -13,6 +13,7 @@
   <a href="#what-thoth-is">What it is</a> ·
   <a href="#safety-first">Safety</a> ·
   <a href="PRIVACY.md">Privacy</a> ·
+  <a href="TESTING.md">Verification</a> ·
   <a href="#try-it">Try it</a> ·
   <a href="#local-ai-and-agent-integration">Integrations</a> ·
   <a href="#roadmap">Roadmap</a>
@@ -140,6 +141,10 @@ Thoth also offers a local [MCP bridge](mcp/README.md) for compatible tools such 
 The bridge uses standard input/output, opens no network port, and exposes no shell, delete, rename, refactor, or execution tool. See [INTEGRATIONS.md](INTEGRATIONS.md) for the agent-facing contract.
 
 For the current local-data boundary, see the [privacy statement](PRIVACY.md). To report a security concern responsibly, see [SECURITY.md](SECURITY.md).
+
+## License
+
+Thoth is licensed under the [Apache License 2.0](LICENSE). The license permits use, modification, and redistribution while including an express patent grant and preserving required notices.
 
 ## Roadmap
 

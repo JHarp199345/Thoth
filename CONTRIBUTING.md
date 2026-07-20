@@ -39,4 +39,4 @@ Keep each pull request small, explain the user-visible behavior, list tests run,
 
 ## License
 
-The project does not yet include an open-source license. Until one is chosen, outside use, redistribution, and contribution terms have not been granted. This will be resolved before inviting general contributions.
+By contributing, you agree that your contribution is provided under the [Apache License 2.0](LICENSE).
