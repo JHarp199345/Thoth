@@ -13,7 +13,7 @@ permissions:
 jobs:
   scan:
     name: SonarQube Cloud scan
-    runs-on: macos-14
+    runs-on: macos-15
     env:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
     steps:
