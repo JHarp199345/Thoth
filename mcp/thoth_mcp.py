@@ -22,21 +22,25 @@ TOOLS = [
     {
         "name": "project_pulse",
         "description": "Read compact local project context: approved constitution, relevant plan records, capabilities, and safety boundary. Does not modify files.",
+        "annotations": {"readOnlyHint": True, "destructiveHint": False},
         "inputSchema": {"type": "object", "properties": {"project_home": {"type": "string", "description": "Absolute local project folder."}}, "required": ["project_home"], "additionalProperties": False},
     },
     {
         "name": "suggest_constitution",
         "description": "Inspect one local project folder and return an editable organization-policy draft. Does not create, move, rename, or delete files.",
+        "annotations": {"readOnlyHint": True, "destructiveHint": False},
         "inputSchema": {"type": "object", "properties": {"project_home": {"type": "string", "description": "Absolute local project folder."}}, "required": ["project_home"], "additionalProperties": False},
     },
     {
         "name": "preflight_move",
         "description": "Create a review-only preflight record for a proposed move. It never moves a file, but records the proposal in Thoth's Chronicle.",
+        "annotations": {"readOnlyHint": False, "destructiveHint": False},
         "inputSchema": {"type": "object", "properties": {"source": {"type": "string"}, "destination": {"type": "string"}, "reason": {"type": "string"}}, "required": ["source", "destination", "reason"], "additionalProperties": False},
     },
     {
         "name": "chronicle_status",
         "description": "Read recent Thoth preflight/transaction records for a project. No project files are modified.",
+        "annotations": {"readOnlyHint": True, "destructiveHint": False},
         "inputSchema": {"type": "object", "properties": {"project_home": {"type": "string", "description": "Absolute local project folder."}}, "required": ["project_home"], "additionalProperties": False},
     },
 ]
