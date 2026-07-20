@@ -26,7 +26,7 @@ thoth suggest-constitution /path/to/project
 
 - **Ollama:** Thoth has a narrow local planner client today.
 - **LM Studio:** use its OpenAI-compatible or native local API; Thoth should add a provider adapter, not an LM Studio-specific workflow.
-- **Hermes, Codex, Claude Code, Odysseus:** expose this contract through a future local MCP server. Each agent can request `project_pulse`, `suggest_constitution`, and `preflight_move`; Thoth stays the policy and audit authority.
+- **Hermes, Codex, Claude Code, Odysseus:** use Thoth's local MCP bridge. Each agent can request `project_pulse`, `suggest_constitution`, `chronicle_status`, and `preflight_move`; Thoth stays the policy and audit authority.
 
 ## Privacy boundary
 
