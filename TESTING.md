@@ -41,3 +41,7 @@ The critical suite is not a generic “does it compile?” check. It must prove,
 ## How findings are handled
 
 Automated findings are leads, not verdicts. Every finding is triaged as one of: confirmed issue, false positive with reason, accepted risk with owner and review date, or insufficient evidence. A green dashboard never substitutes for manual review, a backup, or a user’s explicit approval.
+
+## Local test-runner note
+
+Thoth's XCTest safety suite is compiled by the Swift toolchain. Running it locally requires a full Xcode installation with the XCTest runner; Apple Command Line Tools alone can build the bundle but may not execute it. The repository's macOS GitHub Actions workflow is the independent execution check when full Xcode is unavailable locally.

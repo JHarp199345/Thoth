@@ -79,6 +79,7 @@ The result is meant to be understandable: you should be able to say where a repo
 
 - macOS 14 or later
 - Swift 6 toolchain / Xcode command-line tools
+- Full Xcode is required to execute XCTest locally; the GitHub macOS workflow runs the test suite independently.
 
 Build and run the command-line tool:
 
