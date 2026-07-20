@@ -95,6 +95,8 @@ def handle(request: dict[str, Any]) -> dict[str, Any] | None:
     request_id = request.get("id")
     if method == "notifications/initialized":
         return None
+    if method == "ping":
+        return response(request_id, {})
     if method == "initialize":
         return response(request_id, {"protocolVersion": PROTOCOL_VERSION, "capabilities": {"tools": {}}, "serverInfo": {"name": "thoth", "version": "0.1.0-pre"}, "instructions": "Thoth provides local project-policy facts and review-only proposals. It cannot execute filesystem changes."})
     if method == "tools/list":
