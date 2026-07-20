@@ -143,6 +143,8 @@ The bridge uses standard input/output, opens no network port, and exposes no she
 
 For the current local-data boundary, see the [privacy statement](PRIVACY.md). To report a security concern responsibly, see [SECURITY.md](SECURITY.md).
 
+Thoth's independent static-analysis layers are documented in [TESTING.md](TESTING.md), with [SonarQube Cloud setup](SONARQUBE.md) kept separate so its access token never enters source control.
+
 ## License
 
 Thoth is licensed under the [Apache License 2.0](LICENSE). The license permits use, modification, and redistribution while including an express patent grant and preserving required notices.

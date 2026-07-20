@@ -18,6 +18,8 @@ No single tool can certify that a filesystem organizer is safe. Thoth uses multi
 
 SonarQube Community Build supports Swift and Python, so it is a useful second static-analysis opinion alongside CodeQL. We should connect it to Thoth after choosing the local/server project configuration and make its findings advisory at first. A scanner should be calibrated against real findings before it becomes a merge gate.
 
+Thoth is configured for the related hosted service, SonarQube Cloud, through a token-free project file and GitHub workflow. The scan becomes active only after a maintainer creates the `SONAR_TOKEN` repository secret; setup details are in [SONARQUBE.md](SONARQUBE.md).
+
 ### Semgrep Community Edition
 
 Semgrep is a free, local static-analysis engine with community rules and custom rules. It is a good fit for the Python MCP bridge, workflow/configuration files, and simple project-specific guardrails. It should complement—not replace—Swift tests and CodeQL.

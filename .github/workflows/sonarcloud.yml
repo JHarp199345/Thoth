@@ -1,0 +1,32 @@
+name: SonarQube Cloud analysis
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    name: SonarQube Cloud scan
+    runs-on: macos-14
+    env:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build Swift package
+        run: swift build
+      - name: Explain missing Sonar token
+        if: ${{ env.SONAR_TOKEN == '' }}
+        run: echo "SonarQube Cloud scan skipped until the SONAR_TOKEN repository secret is configured."
+      - name: Scan with SonarQube Cloud
+        if: ${{ env.SONAR_TOKEN != '' }}
+        uses: SonarSource/sonarqube-scan-action@v7
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
